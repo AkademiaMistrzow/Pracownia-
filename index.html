@@ -852,6 +852,13 @@
         gap: 0.2rem;
       }
 
+      .contact-links-strip__locations a,
+      .contact-links-strip__facebook {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+      }
+
       .contact-links-strip__inner a {
         color: var(--green-dk);
         font-weight: 700;
@@ -1729,24 +1736,67 @@
         <div class="contact-links-strip__inner">
           <a
             href="https://www.facebook.com/profile.php?id=61565417424601"
+            class="contact-links-strip__facebook"
             target="_blank"
             rel="noopener noreferrer"
-            >Facebook</a
           >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+              />
+            </svg>
+            Facebook
+          </a>
           <div class="contact-links-strip__locations">
             <span>Zobacz lokalizacje:</span>
             <a
               href="https://maps.app.goo.gl/FzvyeLK43kMaCfoL8"
               target="_blank"
               rel="noopener noreferrer"
-              >Rumia</a
             >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Rumia
+            </a>
             <a
               href="https://maps.app.goo.gl/HiR92eB8LiCsL1KRA"
               target="_blank"
               rel="noopener noreferrer"
-              >Sopot</a
             >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Sopot
+            </a>
           </div>
         </div>
       </section>
